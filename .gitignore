@@ -3,7 +3,7 @@
 /config.log
 /build/
 /PtokaX
-
+contrib/nginx/setup.conf
 # Object and dependency files
 *.o
 *.d
